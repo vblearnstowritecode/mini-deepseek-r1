@@ -27,4 +27,4 @@ Each step generates **8 sampled tries** for each of **4 GSM8K problems** (`32` r
 
 Want to run the 9 CPU unit tests or reproduce the L4/A100 GSM8K GRPO run?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
